@@ -58,4 +58,20 @@ Architecture decisions, infrastructure, application components, and delivery wor
 
 This repository is being organized incrementally.
 
-Application code, Infrastructure as Code, platform configurations, architecture documentation, and GitHub workflows will be introduced as their responsibilities and
+Application code, Infrastructure as Code, platform configurations,
+architecture documentation, and GitHub workflows will be introduced
+incrementally as their responsibilities and requirements become clear.
+
+## Technical Documentation
+
+Technical documentation is maintained in the [`docs/`](docs/README.md)
+directory and evolves alongside the implementation.
+
+Architecture decisions are recorded as
+[Architecture Decision Records (ADRs)](docs/adr/README.md).
+
+## Project Management
+
+Development activities, technical improvements, and implementation
+tasks are tracked through GitHub Issues and the
+[SolidaryTech Engineering & Delivery Project](https://github.com/orgs/1DCLT-TECH-CHALLENGE/projects).
